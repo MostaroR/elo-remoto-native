@@ -2518,7 +2518,7 @@ pub fn rustdesk_interval(i: Interval) -> ThrottledInterval {
 pub fn load_custom_client() {
     #[cfg(windows)]
     {
-        *config::APP_NAME.write().unwrap() = "Elo Remoto".to_owned();
+        *config::APP_NAME.write().unwrap() = "EloRemoto".to_owned();
         let mut defaults = config::DEFAULT_SETTINGS.write().unwrap();
         defaults.insert(keys::OPTION_APPROVE_MODE.to_owned(), "click".to_owned());
         defaults.insert(keys::OPTION_ALLOW_AUTO_UPDATE.to_owned(), "N".to_owned());
